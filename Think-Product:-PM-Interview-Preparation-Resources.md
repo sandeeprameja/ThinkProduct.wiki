@@ -4,6 +4,7 @@
 https://interviewgenie.com/blog-1/2017/7/30/how-to-answer-tell-me-about-yourself
 
 ### Amazon Specific References:
+https://www.amazon.jobs/en/landing_pages/interviewing-at-amazon
 https://interviewgenie.com/blog-1/category/Amazon+interviews
 
 ### Right, a Lot Questions:
