@@ -13,6 +13,7 @@ https://interviewgenie.com/blog-1/2018/12/11/how-to-answer-amazon-are-right-a-lo
 ### Paid Interview Prep:
 https://interviewgenie.com/
 https://interviews.tech/
+https://www.tryexponent.com/
 
 ### PM Interview Questions
 https://docs.google.com/spreadsheets/d/1pmKEYB6H5lk07b6XP0cCPXgEpYyYe4GUP7adNAFvq4s/edit#gid=0
