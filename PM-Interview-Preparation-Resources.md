@@ -3,6 +3,9 @@
 ### How to introduce yourself:
 https://interviewgenie.com/blog-1/2017/7/30/how-to-answer-tell-me-about-yourself
 
+### Why Google/Amazon/Facebook?
+https://igotanoffer.com/blogs/product-manager/why-google-why-amazon-why-facebook-interview-questions
+
 ### Amazon Specific References:
 https://www.amazon.jobs/en/landing_pages/interviewing-at-amazon
 https://interviewgenie.com/blog-1/category/Amazon+interviews
